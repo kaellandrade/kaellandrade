@@ -29,8 +29,8 @@
         "y": 106
       },
       "size": {
-        "width": 280,
-        "height": 280
+        "width": 144,
+        "height": 144
       },
       "config": {
         "detail": "high",
@@ -20360,53 +20360,15 @@
       "instanceId": "widget_1788097735476_1"
     },
     {
-      "widgetId": "terminal-info",
-      "name": "Terminal-info Widget",
-      "position": {
-        "x": 288,
-        "y": 205
-      },
-      "size": {
-        "width": 500,
-        "height": 152
-      },
-      "config": {
-        "headerColor": "#bd93f9",
-        "labelColor": "#ff79c6",
-        "dotColor": "#6272a4",
-        "valueColor": "#f8f8f2",
-        "statsValColor": "#8be9fd",
-        "dividerColor": "#44475a",
-        "showContactSection": false,
-        "showCompany": true,
-        "showFollowing": false,
-        "animationType": "typewriter",
-        "animationPreviewKey": 1,
-        "showHighlights": false,
-        "hideDecorations": false,
-        "showAchievements": true,
-        "showJoined": false,
-        "showStatus": false,
-        "showStars": false,
-        "showUptime": true,
-        "lockAspectRatio": false,
-        "hideBorder": true
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 3,
-      "instanceId": "widget_1788097735476_2"
-    },
-    {
       "widgetId": "ascii-text",
       "name": "Ascii-text Widget",
       "position": {
-        "x": 288,
-        "y": 122
+        "x": 252,
+        "y": 234
       },
       "size": {
-        "width": 488,
-        "height": 88
+        "width": 296,
+        "height": 53
       },
       "config": {
         "customText": "Stay strong, stay well!",
@@ -20438,11 +20400,11 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 8,
-        "y": 504
+        "x": 152,
+        "y": 114
       },
       "size": {
-        "width": 788,
+        "width": 528,
         "height": 120
       },
       "config": {
@@ -20494,47 +20456,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 6
-    },
-    {
-      "instanceId": "widget_1788100836572",
-      "widgetId": "social-media",
-      "name": "Social-media Widget",
-      "position": {
-        "x": 0,
-        "y": 405
-      },
-      "size": {
-        "width": 792,
-        "height": 80
-      },
-      "config": {
-        "selectedSocials": [
-          "github",
-          "linkedin",
-          "website",
-          "spotify",
-          "steam",
-          "discord"
-        ],
-        "socialUrls": {
-          "github": "https://github.com/kaellandrade",
-          "email": "mailto:mikael.java@gmail.com",
-          "website": "https://kaellandrade.github.io/cael/",
-          "spotify": "https://open.spotify.com/user/kaell_andrade",
-          "linkedin": "https://www.linkedin.com/in/micael-andrade-784523220/",
-          "reddit": "https://www.reddit.com/user/gandalf_cinzento/",
-          "steam": "https://steamcommunity.com/profiles/76561198244978636/",
-          "mastodon": "https://lichess.org/@/kaell_andrade",
-          "discord": "https://discord.gg/kaellandrade"
-        },
-        "badgeStyle": "for-the-badge",
-        "animationType": "slide-right",
-        "animationPreviewKey": 1,
-        "hideBorder": true
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6
     }
   ],
   "globalStyles": {
@@ -20550,5 +20471,9 @@
     "transparentBackground": false
   },
   "templateId": "native_simple",
-  "profileSlug": "default"
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1796353329971_6qvya",
+    "updatedAt": "2026-12-04T03:02:12.850Z"
+  }
 }
