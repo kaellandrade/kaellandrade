@@ -25,12 +25,12 @@
       "widgetId": "ascii-art",
       "name": "Ascii-art Widget",
       "position": {
-        "x": 0,
+        "x": 3,
         "y": 106
       },
       "size": {
-        "width": 144,
-        "height": 144
+        "width": 181,
+        "height": 181
       },
       "config": {
         "detail": "high",
@@ -20364,7 +20364,7 @@
       "name": "Ascii-text Widget",
       "position": {
         "x": 252,
-        "y": 234
+        "y": 335
       },
       "size": {
         "width": 296,
@@ -20400,12 +20400,12 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 152,
+        "x": 192,
         "y": 114
       },
       "size": {
-        "width": 528,
-        "height": 120
+        "width": 576,
+        "height": 146.5
       },
       "config": {
         "selectedTechs": [
@@ -20473,7 +20473,7 @@
   "templateId": "native_simple",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796353329971_6qvya",
-    "updatedAt": "2026-12-04T03:02:12.850Z"
+    "revision": "rev_1796353421008_32b1w",
+    "updatedAt": "2026-12-04T03:03:44.138Z"
   }
 }
